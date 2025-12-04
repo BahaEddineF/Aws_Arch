@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudWear - Boutique de Vêtements Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-cloud"></i>
+                    <span>CloudWear</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#products">Produits</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Bienvenue chez CloudWear</h1>
+            <p>Découvrez notre collection exclusive de vêtements premium</p>
+            <a href="#products" class="cta-button">Découvrir nos produits</a>
+        </div>
+        <div class="hero-image">
+            <i class="fas fa-tshirt hero-icon"></i>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>À propos de CloudWear</h2>
+            <p>CloudWear est une boutique spécialisée dans les vêtements de qualité premium. 
+               Nous proposons une sélection soignée de pièces tendance pour tous les styles.</p>
+            <div class="features">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Livraison rapide</h3>
+                    <p>Livraison gratuite sous 48h</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-medal"></i>
+                    <h3>Qualité premium</h3>
+                    <p>Matériaux de haute qualité</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-undo-alt"></i>
+                    <h3>Retours faciles</h3>
+                    <p>Retour sous 30 jours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalogue Produits -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Notre Catalogue</h2>
+            <div class="product-grid">
+                
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-tshirt product-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>T-Shirt Premium Cloud</h3>
+                        <p class="product-description">
+                            T-shirt 100% coton bio avec design exclusif CloudWear. 
+                            Confortable et stylé pour un look décontracté.
+                        </p>
+                        <div class="product-details">
+                            <span class="price">29.99 €</span>
+                            <div class="sizes">
+                                <span>Tailles: S, M, L, XL</span>
+                            </div>
+                        </div>
+                        <button class="add-to-cart" data-product="tshirt">
+                            <i class="fas fa-cart-plus"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-user-tie product-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Chemise Business Cloud</h3>
+                        <p class="product-description">
+                            Chemise élégante pour professionnels. Coupe moderne et 
+                            tissu anti-froissement pour vos journées en entreprise.
+                        </p>
+                        <div class="product-details">
+                            <span class="price">59.99 €</span>
+                            <div class="sizes">
+                                <span>Tailles: S, M, L, XL, XXL</span>
+                            </div>
+                        </div>
+                        <button class="add-to-cart" data-product="chemise">
+                            <i class="fas fa-cart-plus"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-running product-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Hoodie Sport Cloud</h3>
+                        <p class="product-description">
+                            Sweat à capuche technique pour le sport et les loisirs. 
+                            Matière respirante et design moderne CloudWear.
+                        </p>
+                        <div class="product-details">
+                            <span class="price">49.99 €</span>
+                            <div class="sizes">
+                                <span>Tailles: XS, S, M, L, XL</span>
+                            </div>
+                        </div>
+                        <button class="add-to-cart" data-product="hoodie">
+                            <i class="fas fa-cart-plus"></i> Ajouter au panier
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@cloudwear.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+33 1 23 45 67 89</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Rue de la Mode, 75001 Paris</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-cloud"></i> CloudWear</h3>
+                    <p>Votre boutique de vêtements premium en ligne</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#products">Produits</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Livraison et retours</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CloudWear. Tous droits réservés. | Sécurisé par AWS CloudFront & WAF</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript simple pour interaction panier -->
+    <script>
+        let cartCount = 0;
+        const cartCountElement = document.querySelector('.cart-count');
+        const addToCartButtons = document.querySelectorAll('.add-to-cart');
+
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const product = this.getAttribute('data-product');
+                cartCount++;
+                cartCountElement.textContent = cartCount;
+                
+                // Animation du bouton
+                this.style.background = '#27ae60';
+                this.innerHTML = '<i class="fas fa-check"></i> Ajouté !';
+                
+                setTimeout(() => {
+                    this.style.background = '';
+                    this.innerHTML = '<i class="fas fa-cart-plus"></i> Ajouter au panier';
+                }, 2000);
+                
+                console.log(`Produit ${product} ajouté au panier`);
+            });
+        });
+
+        // Smooth scrolling pour les liens
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
